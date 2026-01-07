@@ -1,0 +1,33 @@
+<!-- Modal pour afficher le détail -->
+<div
+  id="detailModal"
+  style="
+    display: none;
+    position: fixed;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    border: 1px solid #888;
+    padding: 20px;
+    z-index: 1000;
+  "
+>
+  <h3>Détail de la demande</h3>
+  <div id="modalContent"></div>
+  <button onclick="document.getElementById('detailModal').style.display='none'">
+    Fermer
+  </button>
+</div>
+<script>
+  function showDetail(rowJson) {
+    var data = JSON.parse(rowJson);
+    var html = "<ul>";
+    for (var key in data) {
+      html += "<li><strong>" + key + "</strong> : " + data[key] + "</li>";
+    }
+    html += "</ul>";
+    document.getElementById("modalContent").innerHTML = html;
+    document.getElementById("detailModal").style.display = "block";
+  }
+</script>

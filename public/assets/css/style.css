@@ -1,0 +1,181 @@
+/* public/assets/css/style.css */
+
+/* Vert OCP principal */
+:root {
+    --ocp-green: #3a7636;
+}
+
+.left-ocp-bg {
+    background: var(--ocp-green);
+    min-height: 100vh;
+}
+
+.text-success {
+    color: var(--ocp-green) !important;
+}
+
+.btn-success {
+    background-color: var(--ocp-green) !important;
+    border-color: var(--ocp-green) !important;
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: #2e5d2b !important;
+    border-color: #2e5d2b !important;
+}
+
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+body,
+html {
+    height: 100%;
+}
+
+body {
+    background: #f6f8fa !important;
+}
+
+.main-content-ocp {
+    margin-left: 260px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding-right: 20px;
+    max-width: calc(100vw - 280px);
+}
+
+.catalogue-pagination-bottom {
+    margin-top: auto;
+}
+
+.card,
+.card-body {
+    border-radius: 16px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    background: #fff;
+}
+
+.sidebar-ocp {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh !important;
+    min-height: 100vh !important;
+    width: 260px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-ocp,
+.sidebar-ocp * {
+    background-color: #3a7636 !important;
+    background: #3a7636 !important;
+    color: #fff !important;
+    border-color: #3a7636 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--ocp-green) !important;
+    box-shadow: 0 0 0 0.2rem rgba(58, 118, 54, 0.15) !important;
+}
+
+/* Pour éviter le scroll horizontal sur petits écrans */
+.container-fluid,
+.row {
+    margin: 0;
+    padding: 0;
+}
+
+/* Pour la sélection multiple plus lisible */
+select[multiple] {
+    min-height: 90px;
+}
+
+/* Pour le logo OCP */
+.left-ocp-bg img {
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.08));
+}
+
+/* Catalogue animations */
+.animate-fade-in {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-overlay {
+    animation: overlayFadeIn 0.2s ease-out;
+}
+
+@keyframes overlayFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.table-row-hover {
+    transition: all 0.2s ease-in-out;
+}
+
+.table-row-hover:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Forçage ultime sidebar verte OCP */
+.sidebar-ocp,
+.sidebar-ocp * {
+    background-color: #3a7636 !important;
+    background: #3a7636 !important;
+    color: #fff !important;
+    border-color: #3a7636 !important;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+}
+
+.table {
+    width: 100%;
+    min-width: 1200px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1400px) {
+    .main-content-ocp {
+        max-width: calc(100vw - 260px);
+    }
+}
+
+@media (max-width: 768px) {
+    .main-content-ocp {
+        margin-left: 0;
+        max-width: 100vw;
+        padding-right: 15px;
+    }
+}
+
+
+
